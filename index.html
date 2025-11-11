@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <link rel="icon" href="logo.png" type="image/png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Agência Criativa Web - Design Digital Responsivo</title>
@@ -11,22 +12,28 @@
 <body>
 
     <!-- Cabeçalho e Navegação -->
-    <header>
-        <div class="container header-content">
-            <div class="logo">Agência Criativa Web</div>
+    <!-- Classe alterada de <header> para <header class="header"> -->
+    <header class="header">
+        <!-- Classe alterada de <div class="container header-content"> para <div class="container header__content"> -->
+        <div class="container header__content">
+            <!-- Classe alterada de <div class="logo"> para <div class="header__logo"> -->
+            <div class="header__logo">Agência Criativa Web</div>
             <nav>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#sobre">Sobre Nós</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#depoimentos">Depoimentos</a></li>
-                    <li><a href="#contato">Contato</a></li>
+                <!-- Classe alterada de <ul class="nav-links"> para <ul class="nav__list"> -->
+                <ul class="nav__list">
+                    <!-- Classes li e a mantidas, mas estilizadas pelo novo CSS -->
+                    <li class="nav__item"><a href="#home">Home</a></li>
+                    <li class="nav__item"><a href="#sobre">Sobre Nós</a></li>
+                    <li class="nav__item"><a href="#servicos">Serviços</a></li>
+                    <li class="nav__item"><a href="#depoimentos">Depoimentos</a></li>
+                    <li class="nav__item"><a href="#contato">Contato</a></li>
                 </ul>
-                <!-- Menu hambúrguer (opcional, para JS) -->
+                <!-- Classes alteradas de <div class="burger"> para <div class="burger"> -->
                 <div class="burger">
-                    <div class="line1"></div>
-                    <div class="line2"></div>
-                    <div class="line3"></div>
+                    <!-- Classes alteradas de <div class="line1/2/3"> para <div class="burger__line"> -->
+                    <div class="burger__line"></div>
+                    <div class="burger__line"></div>
+                    <div class="burger__line"></div>
                 </div>
             </nav>
         </div>
@@ -36,23 +43,31 @@
         <!-- Seção Home (Banner) -->
         <section id="home" class="hero-banner">
             <div class="container">
-                <h1>Transforme sua Presença Digital</h1>
-                <p>Especialistas em criar experiências de usuário memoráveis e responsivas.</p>
-                <a href="#contato" class="btn-primary">Fale Conosco</a>
+                <!-- Classe alterada de <h1> para <h1 class="hero-banner__title"> -->
+                <h1 class="hero-banner__title">Transforme sua Presença Digital</h1>
+                <!-- Classe alterada de <p> para <p class="hero-banner__subtitle"> -->
+                <p class="hero-banner__subtitle">Especialistas em criar experiências de usuário memoráveis e responsivas.</p>
+                <!-- Classe alterada de <a class="btn-primary"> para <a class="btn"> -->
+                <a href="#contato" class="btn">Fale Conosco</a>
             </div>
         </section>
 
         <!-- Seção Sobre Nós -->
         <section id="sobre" class="section-padding">
             <div class="container">
-                <h2>Sobre Nós</h2>
-                <div class="sobre-content">
-                    <p>A <strong>Agência Criativa Web</strong> é apaixonada por design digital inovador. Utilizamos as melhores práticas de desenvolvimento, como Design Responsivo, Flexbox e CSS Grid, para garantir que seu projeto brilhe em qualquer dispositivo. Nossa missão é entregar soluções que superem expectativas.</p>
-                    <ul>
-                        <li><i class="icon-check"></i> Inovação e Criatividade</li>
-                        <li><i class="icon-check"></i> Foco no Resultado</li>
-                        <li><i class="icon-check"></i> Transparência Total</li>
-                        <li><i class="icon-check"></i> Expertise Técnica</li>
+                <!-- Classe adicionada <h2 class="title-section"> -->
+                <h2 class="title-section">Sobre Nós</h2>
+                <!-- Classe alterada de <div class="sobre-content"> para <div class="about__content"> -->
+                <div class="about__content">
+                    <!-- Classe adicionada <p class="about__text"> -->
+                    <p class="about__text">A <strong>Agência Criativa Web</strong> é apaixonada por design digital inovador. Utilizamos as melhores práticas de desenvolvimento, como Design Responsivo, Flexbox e CSS Grid, para garantir que seu projeto brilhe em qualquer dispositivo. Nossa missão é entregar soluções que superem expectativas.</p>
+                    <!-- Classe adicionada <ul class="about__list"> -->
+                    <ul class="about__list">
+                        <!-- Classes adicionadas <li class="about__item"> e <i class="icon-check"> (icon-check é estilizado no CSS) -->
+                        <li class="about__item"><i class="icon-check"></i> Inovação e Criatividade</li>
+                        <li class="about__item"><i class="icon-check"></i> Foco no Resultado</li>
+                        <li class="about__item"><i class="icon-check"></i> Transparência Total</li>
+                        <li class="about__item"><i class="icon-check"></i> Expertise Técnica</li>
                     </ul>
                 </div>
             </div>
@@ -61,22 +76,25 @@
         <!-- Seção Serviços -->
         <section id="servicos" class="section-padding bg-light">
             <div class="container">
-                <h2>Nossos Serviços</h2>
-                <div class="servicos-grid">
-                    <div class="servico-item">
-                        <h3>Design Gráfico</h3>
+                <h2 class="title-section">Nossos Serviços</h2>
+                <!-- Classe alterada de <div class="servicos-grid"> para <div class="services__grid"> -->
+                <div class="services__grid">
+                    <!-- Classe alterada de <div class="servico-item"> para <div class="service-card"> -->
+                    <div class="service-card">
+                        <!-- Classe adicionada <h3 class="service-card__title"> -->
+                        <h3 class="service-card__title">Design Gráfico</h3>
                         <p>Criação de identidade visual, logotipos e materiais gráficos.</p>
                     </div>
-                    <div class="servico-item">
-                        <h3>Desenvolvimento Web</h3>
+                    <div class="service-card">
+                        <h3 class="service-card__title">Desenvolvimento Web</h3>
                         <p>Websites modernos, rápidos, responsivos e otimizados para SEO.</p>
                     </div>
-                    <div class="servico-item">
-                        <h3>Branding</h3>
+                    <div class="service-card">
+                        <h3 class="service-card__title">Branding</h3>
                         <p>Estratégias de marca para conectar sua empresa com seu público-alvo.</p>
                     </div>
-                    <div class="servico-item">
-                        <h3>Marketing Digital</h3>
+                    <div class="service-card">
+                        <h3 class="service-card__title">Marketing Digital</h3>
                         <p>Campanhas eficazes para aumentar sua visibilidade online.</p>
                     </div>
                 </div>
@@ -86,14 +104,17 @@
         <!-- Seção Depoimentos -->
         <section id="depoimentos" class="section-padding">
             <div class="container">
-                <h2>Depoimentos</h2>
-                <div class="depoimentos-container">
-                    <div class="depoimento-card">
-                        <p>"Serviço incrível! A Agência Criativa Web superou minhas expectativas. Meu novo site é rápido e moderno!"</p>
+                <h2 class="title-section">Depoimentos</h2>
+                <!-- Classe alterada de <div class="depoimentos-container"> para <div class="testimonials__container"> -->
+                <div class="testimonials__container">
+                    <!-- Classe alterada de <div class="depoimento-card"> para <div class="testimonial-card"> -->
+                    <div class="testimonial-card">
+                        <!-- Classe adicionada <p class="testimonial-card__text"> -->
+                        <p class="testimonial-card__text">"Serviço incrível! A Agência Criativa Web superou minhas expectativas. Meu novo site é rápido e moderno!"</p>
                         <footer>— João Silva, Cliente Satisfeito</footer>
                     </div>
-                    <div class="depoimento-card">
-                        <p>"Profissionais de alta qualidade. Recomendo a todos que buscam um parceiro digital sério e competente."</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-card__text">"Profissionais de alta qualidade. Recomendo a todos que buscam um parceiro digital sério e competente."</p>
                         <footer>— Maria Souza, CEO</footer>
                     </div>
                 </div>
@@ -103,9 +124,11 @@
         <!-- Seção Contato -->
         <section id="contato" class="section-padding bg-dark text-white">
             <div class="container">
-                <h2>Contato</h2>
-                <div class="contato-container">
-                    <div class="contato-info">
+                <h2 class="title-section">Contato</h2>
+                <!-- Classe alterada de <div class="contato-container"> para <div class="contact__container"> -->
+                <div class="contact__container">
+                    <!-- Classe alterada de <div class="contato-info"> para <div class="contact__info"> -->
+                    <div class="contact__info">
                         <h3>Fale Conosco</h3>
                         <p>Estamos prontos para iniciar seu projeto!</p>
                         <address>
@@ -114,9 +137,11 @@
                             <p><strong>E-mail:</strong> contato@agenciacriativaweb.com.br</p>
                         </address>
                     </div>
-                    <div class="contato-form">
+                    <!-- Classe alterada de <div class="contato-form"> para <div class="contact__form-wrapper"> -->
+                    <div class="contact__form-wrapper">
                         <h3>Envie uma Mensagem</h3>
-                        <form action="#" method="POST">
+                        <!-- Classe adicionada <form class="contact__form"> -->
+                        <form action="#" method="POST" class="contact__form">
                             <label for="nome">Nome:</label>
                             <input type="text" id="nome" name="nome" required>
 
@@ -126,7 +151,8 @@
                             <label for="mensagem">Mensagem:</label>
                             <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
 
-                            <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                            <!-- Classe alterada de <button type="submit" class="btn-primary"> para <button type="submit" class="btn"> -->
+                            <button type="submit" class="btn">Enviar Mensagem</button>
                         </form>
                     </div>
                 </div>
@@ -135,7 +161,8 @@
     </main>
 
     <!-- Rodapé -->
-    <footer>
+    <!-- Classe alterada de <footer> para <footer class="footer"> -->
+    <footer class="footer">
         <div class="container">
             <p>&copy; 2024 Agência Criativa Web. Todos os direitos reservados. Feito com Flexbox e CSS Grid.</p>
         </div>
@@ -143,19 +170,19 @@
 
     <!-- Script JS para o menu responsivo (opcional, básico) -->
     <script>
-        const nav = document.querySelector('nav');
-        const navLinks = document.querySelector('.nav-links');
+        // Seletores JS atualizados para as novas classes BEM
+        const navLinks = document.querySelector('.nav__list'); // Alterado de .nav-links
         const burger = document.querySelector('.burger');
 
         burger.addEventListener('click', () => {
-            navLinks.classList.toggle('nav-active');
-            burger.classList.toggle('toggle');
+            navLinks.classList.toggle('nav__list--active'); // Alterado de nav-active
+            burger.classList.toggle('toggle'); // Toggle para animação do hamburguer (classe mantida)
         });
 
         // Fechar menu ao clicar em um link (melhor UX em mobile)
-        document.querySelectorAll('.nav-links li a').forEach(link => {
+        document.querySelectorAll('.nav__list li a').forEach(link => { // Alterado de .nav-links
             link.addEventListener('click', () => {
-                navLinks.classList.remove('nav-active');
+                navLinks.classList.remove('nav__list--active'); // Alterado de nav-active
                 burger.classList.remove('toggle');
             });
         });

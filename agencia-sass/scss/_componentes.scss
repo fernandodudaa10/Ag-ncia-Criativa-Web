@@ -1,0 +1,54 @@
+// scss/_componentes.scss
+@use 'variaveis' as v;
+@use 'mixins' as m;
+
+// Botão
+.btn {
+    @include m.btn-base; // Uso do mixin
+
+    background: v.$color-primary;
+    color: v.$color-text-light;
+
+    &:hover { // Aninhamento para o estado hover
+        background: v.$color-secondary;
+    }
+}
+
+.title-section {
+    font-size: v.$font-size-large;
+    margin-bottom: v.$space-base * 2; // Operador SASS
+    text-align: center;
+}
+
+// Cards de Serviço
+.service-card {
+    background: v.$color-text-light;
+    padding: v.$space-medium;
+    border-radius: 8px;
+    box-shadow: v.$shadow-light;
+    text-align: center;
+    transition: v.$transition-ease;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    &__title { // BEM: service-card__title
+        color: v.$color-primary;
+        font-size: v.$font-size-medium;
+    }
+}
+
+// Burger Menu (Aninhamento para as linhas)
+.burger {
+    display: none;
+    cursor: pointer;
+
+    &__line { // BEM: burger__line
+        width: 25px;
+        height: 3px;
+        background-color: v.$color-text-dark;
+        margin: 5px;
+        transition: v.$transition-ease;
+    }
+}

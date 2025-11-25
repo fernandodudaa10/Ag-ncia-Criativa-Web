@@ -1,0 +1,14 @@
+// scss/_layout.scss
+@use 'variaveis' as v;
+
+main {
+    // Estilos para o conteúdo principal
+}
+
+.footer {
+    background: v.$color-secondary;
+    color: v.$color-text-light;
+    text-align: center;
+    padding: v.$space-base 0;
+    font-size: v.$font-size-small;
+}

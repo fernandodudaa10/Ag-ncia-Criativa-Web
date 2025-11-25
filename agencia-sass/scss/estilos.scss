@@ -1,0 +1,191 @@
+// scss/estilos.scss
+
+// 1. Importar variáveis e mixins primeiro
+@use 'variaveis' as v;
+@use 'mixins' as m;
+
+// 2. Importar estilos base e layout
+@use 'base';
+@use 'layout';
+
+// 3. Importar componentes e seções específicas
+
+// Header e Nav (Aninhamento)
+.header {
+    background: v.$color-text-light;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    &__content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__logo {
+        font-size: v.$font-size-medium;
+        font-weight: 700;
+        color: v.$color-primary;
+    }
+}
+
+.nav {
+    &__list {
+        display: flex;
+        gap: v.$space-medium;
+
+        // Modificador BEM para menu ativo (controlado via JS)
+        &--active {
+            transform: translateX(0%);
+        }
+    }
+
+    &__item a {
+        color: v.$color-text-dark;
+        font-weight: 500;
+        transition: v.$transition-ease;
+
+        &:hover {
+            color: v.$color-primary;
+        }
+    }
+}
+
+// Seção Home
+.hero-banner {
+    height: 70vh;
+    background: linear-gradient(to right, v.$color-primary, v.$color-secondary);
+    color: v.$color-text-light;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    &__title {
+        font-size: 4vw;
+        margin-bottom: v.$space-small;
+    }
+
+    &__subtitle {
+        font-size: v.$font-size-medium;
+        margin-bottom: v.$space-base;
+    }
+}
+
+// Seção Sobre Nós
+.about {
+    &__content {
+        display: flex;
+        gap: v.$space-medium;
+        align-items: center;
+    }
+
+    &__text, &__list {
+        flex: 1;
+    }
+
+    &__item {
+        margin-bottom: v.$space-small;
+        padding-left: v.$space-base;
+        position: relative;
+
+        &::before { // Pseudo-elemento aninhado
+            content: '✔';
+            color: v.$color-primary;
+            position: absolute;
+            left: 0;
+        }
+    }
+}
+
+// Seção Serviços (Importa estilos de card via _componentes)
+@use 'componentes';
+.services__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: v.$space-medium;
+}
+
+// Seção Depoimentos
+.testimonials {
+    &__container {
+        display: flex;
+        gap: v.$space-medium;
+    }
+}
+
+// Seção Contato
+.contact {
+    &__container {
+        display: flex;
+        gap: v.$space-medium;
+    }
+
+    &__info, &__form-wrapper {
+        flex: 1;
+    }
+
+    &__form {
+        label {
+            display: block;
+            margin-bottom: v.$space-small;
+            font-weight: bold;
+        }
+
+        input, textarea { // Aninhamento de inputs do form
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: v.$space-base;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: v.$font-family-main;
+            font-size: v.$font-size-base;
+        }
+    }
+}
+
+
+// --- 4. Responsividade (Media Queries) ---
+
+@media screen and (max-width: 768px) {
+    
+    .hero-banner__title {
+        font-size: 8vw;
+    }
+    
+    .nav__list {
+        position: fixed;
+        right: 0px;
+        height: 92vh;
+        top: 85px;
+        background-color: v.$color-bg-dark;
+        flex-direction: column;
+        align-items: center;
+        width: 50%;
+        transform: translateX(100%);
+        transition: v.$transition-ease;
+        padding-top: v.$space-medium;
+    }
+
+    .nav__item a {
+        color: v.$color-text-light;
+    }
+    
+    .burger {
+        display: block;
+    }
+
+    // Flexbox em Coluna para Mobile (usando aninhamento)
+    .about__content,
+    .testimonials__container,
+    .contact__container {
+        flex-direction: column;
+    }
+
+    .contact__info, .contact__form-wrapper {
+        margin-bottom: v.$space-base;
+    }
+}

@@ -1,0 +1,19 @@
+// scss/_mixins.scss
+@use 'variaveis' as v;
+
+// Mixin para estilos de botão básicos
+@mixin btn-base {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: v.$space-base;
+    transition: v.$transition-ease;
+    text-decoration: none;
+}
+
+// Mixin para padding padrão de seção
+@mixin section-padding {
+    padding: v.$space-large 0;
+}

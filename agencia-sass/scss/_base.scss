@@ -1,0 +1,45 @@
+// scss/_base.scss
+@use 'variaveis' as v;
+@use 'mixins' as m;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: v.$font-family-main;
+    color: v.$color-text-dark;
+    line-height: 1.6;
+    background-color: v.$color-text-light;
+}
+
+h1, h2, h3 {
+    margin-bottom: v.$space-base;
+    font-weight: 600;
+}
+
+ul { list-style: none; }
+a { text-decoration: none; color: inherit; }
+
+// Classes utilitárias
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.bg-light { background: v.$color-bg-light; }
+.bg-dark { background: v.$color-bg-dark; }
+.text-white { color: v.$color-text-light; }
+.text-center { text-align: center; }
+
+.section-padding {
+    @include m.section-padding; // Uso do mixin
+}
